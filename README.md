@@ -1,9 +1,11 @@
+[English version](README.en.md)
+
 # Critiques IMDB : thèmes et sentiment
 
 Projet de Web Mining (ISSEA, ISE3-DSM). Quels thèmes reviennent dans les critiques favorables ou défavorables, et peut-on prédire le sentiment d'une nouvelle critique ? Le dépôt contient l'application Streamlit, le code, les chiffres, les figures et la présentation.
 
 - **Application en ligne :** [https://web-mining-imdb-issea.streamlit.app](https://web-mining-imdb-issea.streamlit.app)
-- **Auteurs :** [noms à compléter]
+- **Auteurs :** YOUMBI BILLONG Joël
 
 ## Résultats principaux (source : `reports/metrics.json`)
 - Modèle retenu : SVM linéaire calibré. Exactitude de **92,05 %** sur les 9 915 critiques de test, utilisées une seule fois.
