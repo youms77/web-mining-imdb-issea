@@ -2,45 +2,43 @@
   "id": "web-mining-imdb-issea",
   "type": "club-session",
   "title": {
-    "fr": "Critiques IMDB : thèmes et sentiment",
+    "fr": "Thèmes et sentiment des critiques de films IMDb",
     "en": "IMDB reviews: topics and sentiment"
   },
   "summary": {
-    "fr": "Thèmes et sentiment des critiques IMDB, avec une application Streamlit.",
+    "fr": "Le modèle retenu classe correctement 92,05 % des 9 915 critiques de l'échantillon de test.",
     "en": "Topics and sentiment of IMDB reviews, with a Streamlit app."
   },
   "description": {
     "fr": [
-      "Quels thèmes reviennent dans les critiques favorables ou défavorables, et peut-on prédire le sentiment d'une nouvelle critique ? Le projet modélise les thèmes et classe les critiques de films IMDB, puis présente le tout dans une application Streamlit.",
-      "Le modèle retenu, un SVM linéaire calibré, atteint 92,05 % d'exactitude sur les 9 915 critiques de test, utilisées une seule fois."
+      "Ce projet de fouille de textes identifie les thèmes récurrents des critiques de films IMDb et prédit leur sentiment, favorable ou défavorable. Les thèmes sont extraits par factorisation matricielle non négative (NMF) et comparés à ceux des modèles LDA et BERTopic.",
+      "Un SVM linéaire calibré classe correctement 92,05 % des 9 915 critiques de test. Les résultats sont présentés dans une application Streamlit, qui analyse aussi une nouvelle critique et signale les cas incertains."
     ],
     "en": [
       "Which topics recur in positive and negative reviews, and can the sentiment of a new review be predicted? The project models topics and classifies IMDB film reviews, then presents everything in a Streamlit app.",
       "The selected model, a calibrated linear SVM, reaches 92.05% accuracy on the 9,915 test reviews, used only once."
     ]
   },
-  "methods": [
-    "Topic modelling",
-    "NMF",
-    "Linear SVM"
-  ],
-  "tools": [
-    "Python",
-    "Streamlit"
-  ],
+  "features": {
+    "fr": [
+      "Analyse descriptive du corpus",
+      "Exploration des thèmes",
+      "Comparaison des performances des modèles",
+      "Analyse d'une nouvelle critique",
+      "Méthodologie et limites"
+    ]
+  },
+  "methods": ["Topic modelling", "NMF", "Linear SVM"],
+  "tools": ["Python", "Streamlit"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur.",
     "en": "Author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr"
-    ]
+    "app": ["fr"]
   },
   "links": {
     "repo": "https://github.com/youms77/web-mining-imdb-issea",
